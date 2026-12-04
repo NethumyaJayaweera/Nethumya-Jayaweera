@@ -17,5 +17,5 @@
 <br/>
 
 <p align="center">
-  <a href="https://linkedin.com/in/nethumya-jayaweera"><img src="btn-linkedin.svg" width="49.2%" alt="Connect on LinkedIn" /></a><a href="[https://github.com/nethumya-jayaweera?tab=repositories](https://github.com/NethumyaJayaweera?tab=overview&from=2026-11-01&to=2026-11-30)"><img src="btn-repos.svg" width="49.2%" alt="Browse My Repositories" /></a>
+  <a href="https://linkedin.com/in/nethumya-jayaweera"><img src="btn-linkedin.svg" width="49.2%" alt="Connect on LinkedIn" /></a><a href="https://github.com/nethumya-jayaweera?tab=repositories"><img src="btn-repos.svg" width="49.2%" alt="Browse My Repositories" /></a>
 </p>
