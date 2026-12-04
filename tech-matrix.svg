@@ -1,0 +1,249 @@
+<svg width="1100" height="566" viewBox="0 0 1100 566" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="boxGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#060D1F" />
+      <stop offset="100%" stop-color="#0B1933" />
+    </linearGradient>
+    <linearGradient id="ijGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#FE315D" />
+      <stop offset="50%" stop-color="#F97A12" />
+      <stop offset="100%" stop-color="#087CFA" />
+    </linearGradient>
+  </defs>
+
+  <style>
+    @keyframes nodePulse {
+      0%, 100% { opacity: 1; r: 5; }
+      50% { opacity: 0.4; r: 3.5; }
+    }
+    @keyframes lineFlow {
+      0% { stroke-dashoffset: 24; }
+      100% { stroke-dashoffset: 0; }
+    }
+    .secTitle { font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace; font-size: 12px; font-weight: 700; fill: #38BDF8; letter-spacing: 0.9px; }
+    .tile { fill: #040914; stroke: #1E3A8A; stroke-width: 1.3; }
+    .label { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Helvetica, Arial, sans-serif; font-size: 13.5px; font-weight: 700; fill: #F8FAFC; }
+    .iconTxt { font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace; font-size: 10.5px; font-weight: 800; }
+    .nDot { animation: nodePulse 2.2s infinite ease-in-out; }
+    .synapse { stroke: #38BDF8; stroke-opacity: 0.45; stroke-width: 1.5; stroke-dasharray: 4 4; animation: lineFlow 1.5s linear infinite; }
+  </style>
+
+  
+  <rect x="8" y="8" width="534" height="206" rx="18" fill="url(#boxGrad)" stroke="#1E3A8A" stroke-width="1.5" />
+  <circle cx="28" cy="30" r="4.5" fill="#38BDF8" class="nDot" />
+  <text x="42" y="34" class="secTitle">01 // FRONTEND &amp; UI ENGINEERING</text>
+
+  
+  <rect x="24" y="48" width="160" height="42" rx="10" class="tile" />
+  <rect x="33" y="56" width="26" height="26" rx="6" fill="#E34F26" fill-opacity="0.2" stroke="#E34F26" stroke-width="1.2" />
+  <text x="46" y="73" text-anchor="middle" class="iconTxt" fill="#FB923C">&lt;/&gt;</text>
+  <text x="68" y="74" class="label">HTML</text>
+
+  
+  <rect x="195" y="48" width="160" height="42" rx="10" class="tile" />
+  <rect x="204" y="56" width="26" height="26" rx="6" fill="#1572B6" fill-opacity="0.25" stroke="#38BDF8" stroke-width="1.2" />
+  <text x="217" y="73" text-anchor="middle" class="iconTxt" fill="#38BDF8">#</text>
+  <text x="239" y="74" class="label">CSS</text>
+
+  
+  <rect x="366" y="48" width="160" height="42" rx="10" class="tile" />
+  <rect x="375" y="56" width="26" height="26" rx="6" fill="#F7DF1E" />
+  <text x="388" y="74" text-anchor="middle" class="iconTxt" fill="#040914">JS</text>
+  <text x="410" y="74" class="label">JavaScript</text>
+
+  
+  <rect x="24" y="98" width="160" height="42" rx="10" class="tile" />
+  <rect x="33" y="106" width="26" height="26" rx="6" fill="#38BDF8" fill-opacity="0.15" />
+  <ellipse cx="46" cy="119" rx="9" ry="4" stroke="#38BDF8" stroke-width="1.3" fill="none" />
+  <ellipse cx="46" cy="119" rx="9" ry="4" stroke="#38BDF8" stroke-width="1.3" fill="none" transform="rotate(60 46 119)" />
+  <ellipse cx="46" cy="119" rx="9" ry="4" stroke="#38BDF8" stroke-width="1.3" fill="none" transform="rotate(-60 46 119)" />
+  <circle cx="46" cy="119" r="2" fill="#38BDF8" />
+  <text x="68" y="124" class="label">React JS</text>
+
+  
+  <rect x="195" y="98" width="160" height="42" rx="10" class="tile" />
+  <circle cx="217" cy="119" r="13" fill="#0F172A" stroke="#F8FAFC" stroke-width="1.4" />
+  <text x="217" y="123" text-anchor="middle" class="iconTxt" fill="#F8FAFC">N</text>
+  <text x="239" y="124" class="label">Next.js</text>
+
+  
+  <rect x="366" y="98" width="160" height="42" rx="10" class="tile" />
+  <rect x="375" y="106" width="26" height="26" rx="6" fill="#06B6D4" fill-opacity="0.2" />
+  <path d="M381 117 Q385 112 389 117 T396 117 M379 123 Q383 118 387 123 T394 123" stroke="#22D3EE" stroke-width="1.8" fill="none" stroke-linecap="round" />
+  <text x="410" y="124" class="label">Tailwind CSS</text>
+
+  
+  <rect x="24" y="148" width="160" height="42" rx="10" class="tile" />
+  <rect x="33" y="156" width="26" height="26" rx="6" fill="#7952B3" />
+  <text x="46" y="174" text-anchor="middle" class="iconTxt" fill="#FFFFFF">B</text>
+  <text x="68" y="174" class="label">Bootstrap</text>
+
+  
+  <rect x="558" y="8" width="534" height="206" rx="18" fill="url(#boxGrad)" stroke="#1E3A8A" stroke-width="1.5" />
+  <circle cx="578" cy="30" r="4.5" fill="#4ADE80" class="nDot" />
+  <text x="592" y="34" class="secTitle">02 // BACKEND &amp; CORE LANGUAGES</text>
+
+  
+  <rect x="574" y="48" width="160" height="42" rx="10" class="tile" />
+  <polygon points="596,56 607,62 607,75 596,81 585,75 585,62" fill="#22C55E" fill-opacity="0.2" stroke="#4ADE80" stroke-width="1.4" />
+  <text x="596" y="72" text-anchor="middle" class="iconTxt" fill="#4ADE80" font-size="8.5px">JS</text>
+  <text x="618" y="74" class="label">Node.js</text>
+
+  
+  <rect x="745" y="48" width="160" height="42" rx="10" class="tile" />
+  <rect x="754" y="56" width="26" height="26" rx="6" fill="#3776AB" fill-opacity="0.28" stroke="#38BDF8" stroke-width="1.2" />
+  <text x="767" y="73" text-anchor="middle" class="iconTxt" fill="#FACC15">PY</text>
+  <text x="789" y="74" class="label">Python</text>
+
+  
+  <rect x="916" y="48" width="160" height="42" rx="10" class="tile" />
+  <rect x="925" y="56" width="26" height="26" rx="6" fill="#EA580C" fill-opacity="0.25" stroke="#FB923C" stroke-width="1.2" />
+  <path d="M933 67 H943 V73 C943 76 933 76 933 73 Z M936 62 Q938 60 936 58 M940 62 Q942 60 940 58" stroke="#FB923C" stroke-width="1.5" fill="none" stroke-linecap="round" />
+  <text x="960" y="74" class="label">Java</text>
+
+  
+  <rect x="574" y="98" width="160" height="42" rx="10" class="tile" />
+  <ellipse cx="596" cy="119" rx="13" ry="9" fill="#777BB4" fill-opacity="0.35" stroke="#818CF8" stroke-width="1.3" />
+  <text x="596" y="122" text-anchor="middle" class="iconTxt" fill="#C7D2FE" font-size="8.5px">php</text>
+  <text x="618" y="124" class="label">PHP</text>
+
+  
+  <rect x="745" y="98" width="160" height="42" rx="10" class="tile" />
+  <rect x="754" y="106" width="26" height="26" rx="6" fill="#FF2D20" fill-opacity="0.22" stroke="#F87171" stroke-width="1.2" />
+  <path d="M761 112 V124 L768 127 L774 123 V116 L768 119" stroke="#F87171" stroke-width="1.6" fill="none" stroke-linejoin="round" />
+  <text x="789" y="124" class="label">Laravel</text>
+
+  
+  <rect x="8" y="228" width="534" height="156" rx="18" fill="url(#boxGrad)" stroke="#1E3A8A" stroke-width="1.5" />
+  <circle cx="28" cy="250" r="4.5" fill="#22D3EE" class="nDot" />
+  <text x="42" y="254" class="secTitle">03 // MOBILE APPS &amp; EMBEDDED HARDWARE</text>
+
+  
+  <rect x="24" y="268" width="244" height="42" rx="10" class="tile" />
+  <rect x="33" y="276" width="26" height="26" rx="6" fill="#02569B" fill-opacity="0.35" />
+  <polygon points="48,279 53,279 43,289 40,286" fill="#38BDF8" />
+  <polygon points="48,288 53,288 47,294 53,300 48,300 42,294" fill="#7DD3FC" />
+  <text x="70" y="294" class="label">Flutter</text>
+
+  
+  <rect x="282" y="268" width="244" height="42" rx="10" class="tile" />
+  <rect x="291" y="276" width="26" height="26" rx="6" fill="#38BDF8" fill-opacity="0.15" stroke="#38BDF8" stroke-width="1.2" />
+  <text x="304" y="293" text-anchor="middle" class="iconTxt" fill="#38BDF8" font-size="9px">RN</text>
+  <text x="328" y="294" class="label">React Native</text>
+
+  
+  <rect x="24" y="318" width="244" height="42" rx="10" class="tile" />
+  <rect x="33" y="326" width="26" height="26" rx="6" fill="#3DDC84" fill-opacity="0.2" />
+  <path d="M39 342 A7 7 0 0 1 53 342 Z" fill="#4ADE80" />
+  <line x1="41" y1="336" x2="39" y2="333" stroke="#4ADE80" stroke-width="1.3" stroke-linecap="round" />
+  <line x1="51" y1="336" x2="53" y2="333" stroke="#4ADE80" stroke-width="1.3" stroke-linecap="round" />
+  <text x="70" y="344" class="label">Android</text>
+
+  
+  <rect x="282" y="318" width="244" height="42" rx="10" class="tile" />
+  <rect x="291" y="326" width="26" height="26" rx="6" fill="#00979D" fill-opacity="0.28" stroke="#22D3EE" stroke-width="1.2" />
+  <circle cx="300" cy="339" r="4" stroke="#22D3EE" stroke-width="1.4" fill="none" />
+  <circle cx="308" cy="339" r="4" stroke="#22D3EE" stroke-width="1.4" fill="none" />
+  <text x="328" y="344" class="label">Arduino</text>
+
+  
+  <rect x="558" y="228" width="534" height="156" rx="18" fill="url(#boxGrad)" stroke="#1E3A8A" stroke-width="1.5" />
+  <circle cx="578" cy="250" r="4.5" fill="#FACC15" class="nDot" />
+  <text x="592" y="254" class="secTitle">04 // DATABASES &amp; CLOUD INFRASTRUCTURE</text>
+
+  
+  <rect x="574" y="268" width="244" height="42" rx="10" class="tile" />
+  <rect x="583" y="276" width="26" height="26" rx="6" fill="#00758F" fill-opacity="0.35" stroke="#38BDF8" stroke-width="1.2" />
+  <text x="596" y="293" text-anchor="middle" class="iconTxt" fill="#38BDF8" font-size="9px">SQL</text>
+  <text x="620" y="294" class="label">MySQL</text>
+
+  
+  <rect x="832" y="268" width="244" height="42" rx="10" class="tile" />
+  <rect x="841" y="276" width="26" height="26" rx="6" fill="#47A248" fill-opacity="0.22" />
+  <path d="M854 279 C859 285 859 293 854 299 C849 293 849 285 854 279 Z" fill="#4ADE80" />
+  <text x="878" y="294" class="label">MongoDB</text>
+
+  
+  <rect x="574" y="318" width="244" height="42" rx="10" class="tile" />
+  <rect x="583" y="326" width="26" height="26" rx="6" fill="#6366F1" fill-opacity="0.25" stroke="#818CF8" stroke-width="1.2" />
+  <text x="596" y="343" text-anchor="middle" class="iconTxt" fill="#A5B4FC" font-size="8.5px">{}</text>
+  <text x="620" y="344" class="label">NoSQL</text>
+
+  
+  <rect x="832" y="318" width="244" height="42" rx="10" class="tile" />
+  <rect x="841" y="326" width="26" height="26" rx="6" fill="#FFCA28" fill-opacity="0.2" />
+  <polygon points="850,347 852,331 857,338 860,334 861,347 855,350" fill="#FACC15" />
+  <text x="878" y="344" class="label">Firebase</text>
+
+  
+  <rect x="8" y="398" width="534" height="158" rx="18" fill="url(#boxGrad)" stroke="#2563EB" stroke-width="1.5" />
+  <circle cx="28" cy="420" r="4.5" fill="#FB923C" class="nDot" />
+  <text x="42" y="424" class="secTitle">05 // PROFESSIONAL IDEs &amp; DEV ENVIRONMENTS</text>
+
+  
+  <rect x="24" y="438" width="244" height="42" rx="10" class="tile" />
+  <rect x="33" y="446" width="26" height="26" rx="6" fill="url(#ijGrad)" />
+  <rect x="36" y="449" width="20" height="20" rx="3" fill="#040914" />
+  <text x="46" y="461" text-anchor="middle" class="iconTxt" fill="#FFFFFF" font-size="8.5px">IJ</text>
+  <line x1="39" y1="465" x2="48" y2="465" stroke="#FFFFFF" stroke-width="1.5" />
+  <text x="70" y="464" class="label">IntelliJ IDEA</text>
+
+  
+  <rect x="282" y="438" width="244" height="42" rx="10" class="tile" />
+  <rect x="291" y="446" width="26" height="26" rx="6" fill="#007ACC" fill-opacity="0.28" stroke="#38BDF8" stroke-width="1.2" />
+  <path d="M298 454 L309 464 V451 L298 462" stroke="#38BDF8" stroke-width="1.8" fill="none" stroke-linejoin="round" />
+  <text x="328" y="464" class="label">VS Code</text>
+
+  
+  <rect x="24" y="490" width="244" height="42" rx="10" class="tile" />
+  <rect x="33" y="498" width="26" height="26" rx="6" fill="#38BDF8" fill-opacity="0.2" stroke="#38BDF8" stroke-width="1.2" />
+  <path d="M46 503 L40 519 M46 503 L52 519 M41 514 Q46 511 51 514" stroke="#38BDF8" stroke-width="1.7" fill="none" stroke-linecap="round" />
+  <text x="70" y="516" class="label">Antigravity</text>
+
+  
+  <rect x="558" y="398" width="534" height="158" rx="18" fill="url(#boxGrad)" stroke="#2563EB" stroke-width="1.6" />
+  <circle cx="578" cy="420" r="4.5" fill="#818CF8" class="nDot" />
+  <text x="592" y="424" class="secTitle">06 // AI DEVELOPMENT &amp; RESEARCH FRONTIER</text>
+
+  
+  <rect x="574" y="438" width="242" height="42" rx="10" class="tile" />
+  <rect x="583" y="446" width="26" height="26" rx="6" fill="#38BDF8" fill-opacity="0.2" stroke="#38BDF8" stroke-width="1.2" />
+  <text x="596" y="463" text-anchor="middle" class="iconTxt" fill="#38BDF8" font-size="9.5px">AI</text>
+  <text x="618" y="464" class="label">AI Development</text>
+
+  
+  <rect x="574" y="490" width="242" height="42" rx="10" class="tile" />
+  <rect x="583" y="498" width="26" height="26" rx="6" fill="#818CF8" fill-opacity="0.25" stroke="#818CF8" stroke-width="1.2" />
+  <circle cx="596" cy="511" r="5" stroke="#A5B4FC" stroke-width="1.5" fill="none" />
+  <circle cx="596" cy="511" r="2" fill="#34D399" />
+  <text x="618" y="516" class="label">AI Research &amp; Models</text>
+
+  
+  <g>
+    <line x1="845" y1="450" x2="925" y2="442" class="synapse" />
+    <line x1="845" y1="450" x2="925" y2="480" class="synapse" />
+    <line x1="845" y1="450" x2="925" y2="518" class="synapse" />
+    <line x1="845" y1="508" x2="925" y2="442" class="synapse" />
+    <line x1="845" y1="508" x2="925" y2="480" class="synapse" />
+    <line x1="845" y1="508" x2="925" y2="518" class="synapse" />
+
+    <line x1="925" y1="442" x2="1005" y2="460" class="synapse" />
+    <line x1="925" y1="442" x2="1005" y2="500" class="synapse" />
+    <line x1="925" y1="480" x2="1005" y2="460" class="synapse" />
+    <line x1="925" y1="480" x2="1005" y2="500" class="synapse" />
+    <line x1="925" y1="518" x2="1005" y2="460" class="synapse" />
+    <line x1="925" y1="518" x2="1005" y2="500" class="synapse" />
+
+    <line x1="1005" y1="460" x2="1062" y2="480" class="synapse" />
+    <line x1="1005" y1="500" x2="1062" y2="480" class="synapse" />
+
+    <circle cx="845" cy="450" r="5" fill="#38BDF8" class="nDot" />
+    <circle cx="845" cy="508" r="5" fill="#38BDF8" class="nDot" />
+    <circle cx="925" cy="442" r="5" fill="#60A5FA" class="nDot" />
+    <circle cx="925" cy="480" r="5" fill="#818CF8" class="nDot" />
+    <circle cx="925" cy="518" r="5" fill="#60A5FA" class="nDot" />
+    <circle cx="1005" cy="460" r="5" fill="#38BDF8" class="nDot" />
+    <circle cx="1005" cy="500" r="5" fill="#818CF8" class="nDot" />
+    <circle cx="1062" cy="480" r="6.5" fill="#34D399" class="nDot" />
+  </g>
+</svg>
