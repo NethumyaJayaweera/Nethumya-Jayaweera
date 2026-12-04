@@ -1,0 +1,115 @@
+<svg width="1100" height="414" viewBox="0 0 1100 414" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="boxGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#060D1F" />
+      <stop offset="100%" stop-color="#0B1933" />
+    </linearGradient>
+  </defs>
+
+  <style>
+    @keyframes nodePulse {
+      0%, 100% { opacity: 1; r: 5; }
+      50% { opacity: 0.4; r: 3.5; }
+    }
+    @keyframes lineFlow {
+      0% { stroke-dashoffset: 24; }
+      100% { stroke-dashoffset: 0; }
+    }
+    .secTitle { font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace; font-size: 12px; font-weight: 700; fill: #38BDF8; letter-spacing: 0.9px; }
+    .pillBg { fill: #040914; stroke: #1E3A8A; stroke-width: 1.2; }
+    .pillText { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Helvetica, Arial, sans-serif; font-size: 12.5px; font-weight: 600; fill: #E2E8F0; }
+    .nDot { animation: nodePulse 2.2s infinite ease-in-out; }
+    .synapse { stroke: #38BDF8; stroke-opacity: 0.45; stroke-width: 1.5; stroke-dasharray: 4 4; animation: lineFlow 1.5s linear infinite; }
+  </style>
+
+  
+  <rect x="8" y="8" width="534" height="116" rx="16" fill="url(#boxGrad)" stroke="#1E3A8A" stroke-width="1.5" />
+  <circle cx="28" cy="30" r="4.5" fill="#38BDF8" class="nDot" />
+  <text x="42" y="34" class="secTitle">01 // FRONTEND &amp; UI ENGINEERING</text>
+
+  <rect x="24" y="48" width="116" height="28" rx="8" class="pillBg" /><circle cx="38" cy="62" r="3.5" fill="#38BDF8" /><text x="49" y="66" class="pillText">HTML</text>
+  <rect x="150" y="48" width="116" height="28" rx="8" class="pillBg" /><circle cx="164" cy="62" r="3.5" fill="#60A5FA" /><text x="175" y="66" class="pillText">CSS</text>
+  <rect x="276" y="48" width="116" height="28" rx="8" class="pillBg" /><circle cx="290" cy="62" r="3.5" fill="#FACC15" /><text x="301" y="66" class="pillText">JavaScript</text>
+  <rect x="402" y="48" width="122" height="28" rx="8" class="pillBg" /><circle cx="416" cy="62" r="3.5" fill="#38BDF8" /><text x="427" y="66" class="pillText">React JS</text>
+
+  <rect x="24" y="84" width="116" height="28" rx="8" class="pillBg" /><circle cx="38" cy="98" r="3.5" fill="#F8FAFC" /><text x="49" y="102" class="pillText">Next.js</text>
+  <rect x="150" y="84" width="136" height="28" rx="8" class="pillBg" /><circle cx="164" cy="98" r="3.5" fill="#22D3EE" /><text x="175" y="102" class="pillText">Tailwind CSS</text>
+  <rect x="296" y="84" width="124" height="28" rx="8" class="pillBg" /><circle cx="310" cy="98" r="3.5" fill="#A78BFA" /><text x="321" y="102" class="pillText">Bootstrap</text>
+
+  
+  <rect x="558" y="8" width="534" height="116" rx="16" fill="url(#boxGrad)" stroke="#1E3A8A" stroke-width="1.5" />
+  <circle cx="578" cy="30" r="4.5" fill="#4ADE80" class="nDot" />
+  <text x="592" y="34" class="secTitle">02 // BACKEND &amp; CORE LANGUAGES</text>
+
+  <rect x="574" y="48" width="120" height="28" rx="8" class="pillBg" /><circle cx="588" cy="62" r="3.5" fill="#4ADE80" /><text x="599" y="66" class="pillText">Node.js</text>
+  <rect x="704" y="48" width="120" height="28" rx="8" class="pillBg" /><circle cx="718" cy="62" r="3.5" fill="#38BDF8" /><text x="729" y="66" class="pillText">Python</text>
+  <rect x="834" y="48" width="120" height="28" rx="8" class="pillBg" /><circle cx="848" cy="62" r="3.5" fill="#FB923C" /><text x="859" y="66" class="pillText">Java</text>
+
+  <rect x="574" y="84" width="120" height="28" rx="8" class="pillBg" /><circle cx="588" cy="98" r="3.5" fill="#818CF8" /><text x="599" y="102" class="pillText">PHP</text>
+  <rect x="704" y="84" width="120" height="28" rx="8" class="pillBg" /><circle cx="718" cy="98" r="3.5" fill="#F87171" /><text x="729" y="102" class="pillText">Laravel</text>
+
+  
+  <rect x="8" y="138" width="534" height="116" rx="16" fill="url(#boxGrad)" stroke="#1E3A8A" stroke-width="1.5" />
+  <circle cx="28" cy="160" r="4.5" fill="#22D3EE" class="nDot" />
+  <text x="42" y="164" class="secTitle">03 // MOBILE APPS &amp; EMBEDDED HARDWARE</text>
+
+  <rect x="24" y="178" width="130" height="28" rx="8" class="pillBg" /><circle cx="38" cy="192" r="3.5" fill="#38BDF8" /><text x="49" y="196" class="pillText">Flutter</text>
+  <rect x="164" y="178" width="146" height="28" rx="8" class="pillBg" /><circle cx="178" cy="192" r="3.5" fill="#60A5FA" /><text x="189" y="196" class="pillText">React Native</text>
+
+  <rect x="24" y="214" width="130" height="28" rx="8" class="pillBg" /><circle cx="38" cy="228" r="3.5" fill="#4ADE80" /><text x="49" y="232" class="pillText">Android</text>
+  <rect x="164" y="214" width="146" height="28" rx="8" class="pillBg" /><circle cx="178" cy="228" r="3.5" fill="#22D3EE" /><text x="189" y="232" class="pillText">Arduino</text>
+
+  
+  <rect x="558" y="138" width="534" height="116" rx="16" fill="url(#boxGrad)" stroke="#1E3A8A" stroke-width="1.5" />
+  <circle cx="578" cy="160" r="4.5" fill="#FACC15" class="nDot" />
+  <text x="592" y="164" class="secTitle">04 // DATABASES &amp; CLOUD INFRASTRUCTURE</text>
+
+  <rect x="574" y="178" width="130" height="28" rx="8" class="pillBg" /><circle cx="588" cy="192" r="3.5" fill="#38BDF8" /><text x="599" y="196" class="pillText">MySQL</text>
+  <rect x="714" y="178" width="136" height="28" rx="8" class="pillBg" /><circle cx="728" cy="192" r="3.5" fill="#4ADE80" /><text x="739" y="196" class="pillText">MongoDB</text>
+
+  <rect x="574" y="214" width="130" height="28" rx="8" class="pillBg" /><circle cx="588" cy="228" r="3.5" fill="#93C5FD" /><text x="599" y="232" class="pillText">NoSQL</text>
+  <rect x="714" y="214" width="136" height="28" rx="8" class="pillBg" /><circle cx="728" cy="228" r="3.5" fill="#FACC15" /><text x="739" y="232" class="pillText">Firebase</text>
+
+  
+  <rect x="8" y="268" width="1084" height="138" rx="16" fill="url(#boxGrad)" stroke="#2563EB" stroke-width="1.6" />
+  <circle cx="28" cy="292" r="4.5" fill="#818CF8" class="nDot" />
+  <text x="42" y="296" class="secTitle">05 // ARTIFICIAL INTELLIGENCE DEVELOPMENT &amp; RESEARCH FRONTIER</text>
+
+  <rect x="24" y="314" width="175" height="32" rx="8" class="pillBg" /><circle cx="40" cy="330" r="4" fill="#38BDF8" /><text x="52" y="334" class="pillText">AI Development</text>
+  <rect x="210" y="314" width="235" height="32" rx="8" class="pillBg" /><circle cx="226" cy="330" r="4" fill="#818CF8" /><text x="238" y="334" class="pillText">AI Research &amp; Applied Models</text>
+  <rect x="24" y="356" width="275" height="32" rx="8" class="pillBg" /><circle cx="40" cy="372" r="4" fill="#34D399" /><text x="52" y="376" class="pillText">Real-World Scenario Automation</text>
+
+  
+  <g>
+    
+    <line x1="780" y1="305" x2="880" y2="295" class="synapse" />
+    <line x1="780" y1="305" x2="880" y2="338" class="synapse" />
+    <line x1="780" y1="305" x2="880" y2="380" class="synapse" />
+    <line x1="780" y1="368" x2="880" y2="295" class="synapse" />
+    <line x1="780" y1="368" x2="880" y2="338" class="synapse" />
+    <line x1="780" y1="368" x2="880" y2="380" class="synapse" />
+
+    <line x1="880" y1="295" x2="985" y2="316" class="synapse" />
+    <line x1="880" y1="295" x2="985" y2="360" class="synapse" />
+    <line x1="880" y1="338" x2="985" y2="316" class="synapse" />
+    <line x1="880" y1="338" x2="985" y2="360" class="synapse" />
+    <line x1="880" y1="380" x2="985" y2="316" class="synapse" />
+    <line x1="880" y1="380" x2="985" y2="360" class="synapse" />
+
+    <line x1="985" y1="316" x2="1055" y2="338" class="synapse" />
+    <line x1="985" y1="360" x2="1055" y2="338" class="synapse" />
+
+    
+    <circle cx="780" cy="305" r="5" fill="#38BDF8" class="nDot" />
+    <circle cx="780" cy="368" r="5" fill="#38BDF8" class="nDot" />
+    
+    <circle cx="880" cy="295" r="5" fill="#60A5FA" class="nDot" />
+    <circle cx="880" cy="338" r="5" fill="#818CF8" class="nDot" />
+    <circle cx="880" cy="380" r="5" fill="#60A5FA" class="nDot" />
+    
+    <circle cx="985" cy="316" r="5" fill="#38BDF8" class="nDot" />
+    <circle cx="985" cy="360" r="5" fill="#818CF8" class="nDot" />
+    
+    <circle cx="1055" cy="338" r="7" fill="#34D399" class="nDot" />
+  </g>
+</svg>
