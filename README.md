@@ -1,6 +1,6 @@
 <!-- NAVY BLUE ANIMATED HEADER -->
 <div align="center">
-  <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:050B18,50:0F294A,100:1E40AF&height=215&section=header&text=Hey%2C%20I'm%20%5BYour%20Name%5D!&fontSize=40&fontColor=E0F2FE&animation=fadeIn&fontAlignY=36&desc=Turning%20Real-World%20Headaches%20into%20Working%20Software%20%26%20Practical%20AI&descSize=16&descAlignY=60&descColor=38BDF8" alt="Header Banner" />
+  <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:050B18,50:0F294A,100:1E40AF&height=215&section=header&text=Hey+Im+Your+Name&fontSize=40&fontColor=E0F2FE&animation=fadeIn&fontAlignY=36&desc=Full-Stack+Software+Engineering+and+Practical+AI&descSize=16&descAlignY=60&descColor=38BDF8" alt="Header Banner" />
 
   <a href="https://git.io/typing-svg">
     <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=18&duration=2800&pause=900&color=38BDF8&center=true&vCenter=true&width=740&lines=Software+Engineering+Undergrad+%40+Birmingham+City+University+(UK);Undergrad+%40+Univ.+of+Sri+Jayewardenepura+(Switching+to+CS+Next+Year);Full-Stack+Builder+%7C+AI+Developer+%26+Future+AI+Researcher;Powered+by+curiosity%2C+clean+architecture%2C+and+questionable+sleep+schedules" alt="Typing Bio" />
